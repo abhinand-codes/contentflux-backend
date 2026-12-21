@@ -4,6 +4,7 @@
 
 **A role-based content platform backend: admins publish blogs, readers get a personal feed that tracks what they have already seen.**
 
+[![Tests](https://github.com/abhinand-codes/contentflux-backend/actions/workflows/tests.yml/badge.svg)](https://github.com/abhinand-codes/contentflux-backend/actions/workflows/tests.yml)
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Sanctum](https://img.shields.io/badge/Auth-Sanctum-2C5364?style=flat-square)
@@ -44,7 +45,14 @@ php artisan migrate
 php artisan serve
 ```
 
+## Tests
+
+```bash
+php artisan test
+```
+
+16 feature tests cover registration and login, token-protected routes, the admin/reader role split (403s both ways), admin blog create/update/publish/soft-delete, the dashboard counts, the unseen/seen reader feed, idempotent view tracking, draft visibility and pagination. CI runs them on PHP 8.2, 8.3 and 8.4.
+
 ## Roadmap
 
-- Feature tests for the auth, role and feed flows
 - Pagination and search on the blog feeds
