@@ -51,7 +51,7 @@ php artisan serve
 php artisan test
 ```
 
-16 feature tests cover registration and login, token-protected routes, the admin/reader role split (403s both ways), admin blog create/update/publish/soft-delete, the dashboard counts, the unseen/seen reader feed, idempotent view tracking, draft visibility and pagination. CI runs them on PHP 8.2, 8.3 and 8.4.
+19 tests (16 feature, 3 unit) cover registration and login, token-protected routes, the admin/reader role split (403s both ways), admin blog create/update/publish/soft-delete, the dashboard counts, the unseen/seen reader feed, idempotent view tracking, draft visibility, pagination and the blog policy rules. CI runs them on PHP 8.2, 8.3 and 8.4.
 
 ## Roadmap
 
